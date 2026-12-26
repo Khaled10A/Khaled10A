@@ -1,4 +1,6 @@
-# Khaled Alnajjar
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:121212,100:C8102E&height=180&section=header&text=Khaled%20Alnajjar&fontColor=ffffff&fontSize=48)
+
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4D5A&width=500&lines=Cybersecurity+Student;42+Amman+Learner;Future+Red+Teamer;Learn.+Break.+Build.)
 
 > `$ whoami`
 > Computer Science student focused on Cybersecurity. I build things to understand how they break.
@@ -48,6 +50,8 @@ Python port scanner with both CLI and desktop GUI that checks the most common po
 | [push_swap](https://github.com/Khaled10A/PUSH_SWAP) | Group project: sorts a stack of integers with a limited instruction set | C |
 | [grademe-portfolio](https://github.com/Khaled10A/grademe-portfolio) | Exercises validated by Grademe | — |
 | [Python](https://github.com/Khaled10A/Python) | 42 Python modules, starting with Growing Code | Python |
+
+![streak](https://streak-stats.demolab.com?user=Khaled10A&theme=dark&background=121212&ring=C8102E&fire=FF4D5A&currStreakLabel=FF4D5A)
 
 ## 📫 Find Me
 
