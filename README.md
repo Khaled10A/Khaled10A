@@ -10,25 +10,25 @@
 
 ## ⚙️ Tech Stack
 
-![C](https://img.shields.io/badge/C-121212?style=for-the-badge&logo=c&logoColor=FF4D5A)
-![C++](https://img.shields.io/badge/C++-121212?style=for-the-badge&logo=cplusplus&logoColor=FF4D5A)
-![Rust](https://img.shields.io/badge/Rust-121212?style=for-the-badge&logo=rust&logoColor=FF4D5A)
-![Go](https://img.shields.io/badge/Go-121212?style=for-the-badge&logo=go&logoColor=FF4D5A)
-![Python](https://img.shields.io/badge/Python-121212?style=for-the-badge&logo=python&logoColor=FF4D5A)
-![JavaScript](https://img.shields.io/badge/JavaScript-121212?style=for-the-badge&logo=javascript&logoColor=FF4D5A)
-![PHP](https://img.shields.io/badge/PHP-121212?style=for-the-badge&logo=php&logoColor=FF4D5A)
-![Laravel](https://img.shields.io/badge/Laravel-121212?style=for-the-badge&logo=laravel&logoColor=FF4D5A)
-![React](https://img.shields.io/badge/React-121212?style=for-the-badge&logo=react&logoColor=FF4D5A)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-121212?style=for-the-badge&logo=postgresql&logoColor=FF4D5A)
-![Linux](https://img.shields.io/badge/Linux-121212?style=for-the-badge&logo=linux&logoColor=FF4D5A)
-![Git](https://img.shields.io/badge/Git-121212?style=for-the-badge&logo=git&logoColor=FF4D5A)
+![C](https://img.shields.io/badge/C-C8102E?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-C8102E?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-C8102E?style=for-the-badge&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-C8102E?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-C8102E?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-C8102E?style=for-the-badge&logo=javascript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-C8102E?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-C8102E?style=for-the-badge&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-C8102E?style=for-the-badge&logo=react&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-C8102E?style=for-the-badge&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-C8102E?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-C8102E?style=for-the-badge&logo=git&logoColor=white)
 
 ## 🖥️ Operating Systems
 
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-121212?style=for-the-badge&logo=archlinux&logoColor=FF4D5A)
-![openSUSE](https://img.shields.io/badge/openSUSE-121212?style=for-the-badge&logo=opensuse&logoColor=FF4D5A)
-![Fedora](https://img.shields.io/badge/Fedora-121212?style=for-the-badge&logo=fedora&logoColor=FF4D5A)
-![Windows Server](https://img.shields.io/badge/Windows_Server-121212?style=for-the-badge)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-C8102E?style=for-the-badge&logo=archlinux&logoColor=white)
+![openSUSE](https://img.shields.io/badge/openSUSE-C8102E?style=for-the-badge&logo=opensuse&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-C8102E?style=for-the-badge&logo=fedora&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-C8102E?style=for-the-badge)
 
 ## 🚀 Featured Projects
 
@@ -52,8 +52,8 @@ Python port scanner with both CLI and desktop GUI that checks the most common po
 
 ## 📫 Find Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Khaled10A-121212?style=for-the-badge&logo=github&logoColor=FF4D5A)](https://github.com/Khaled10A)
-[![Instagram](https://img.shields.io/badge/Instagram-__10qrv-121212?style=for-the-badge&logo=instagram&logoColor=FF4D5A)](https://www.instagram.com/_10qrv/)
+[![GitHub](https://img.shields.io/badge/GitHub-Khaled10A-C8102E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khaled10A)
+[![Instagram](https://img.shields.io/badge/Instagram-__10qrv-C8102E?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_10qrv/)
 
 ---
 
