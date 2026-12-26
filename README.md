@@ -1,62 +1,63 @@
-![header](https://capsule-render.vercel.app/api?type=rect&color=121212&height=110&text=khaled@github:~$&fontColor=FF4D5A&fontSize=42)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:121212,100:C8102E&height=180&section=header&text=Khaled%20Alnajjar&fontColor=ffffff&fontSize=48)
 
-![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=900&color=FF4D5A&width=600&lines=%24+whoami;Khaled+Alnajjar;Cybersecurity+%26+Systems+Engineering;Learn.+Break.+Build.)
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4D5A&width=500&lines=Cybersecurity+%26+Systems+Engineering;Future+Red+Teamer;Learn.+Break.+Build.)
 
-```console
-khaled@github:~$ neofetch
+> `$ whoami`
+> Computer Science student focused on Cybersecurity. I build things to understand how they break.
 
-   .--.        khaled@github
-  |o_o |       -------------
-  |:_/ |       Name    : Khaled Alnajjar
- //   \ \      Field   : Cybersecurity & Systems Engineering
-(|     | )     School  : Amman Arab University, 42 Amman
-/'\_   _/`\    Targets : Red Team, Bug Bounty, Hardware Security
-\___)=(___/    OS      : Arch, openSUSE, Fedora, Windows Server
-```
+- 🎓 Computer Science (Cybersecurity), Amman Arab University
+- 🧠 Member of 42 Amman
+- 🎯 Working toward: Red Team, Bug Bounty and Hardware Offensive Security
+- 🔭 Also interested in: Software Engineering, AI and FinTech
 
-### `$ ls ~/skills`
+## ⚙️ Tech Stack
 
-![C](https://img.shields.io/badge/C-121212?style=flat-square&logo=c&logoColor=FF4D5A)
-![C++](https://img.shields.io/badge/C++-121212?style=flat-square&logo=cplusplus&logoColor=FF4D5A)
-![Rust](https://img.shields.io/badge/Rust-121212?style=flat-square&logo=rust&logoColor=FF4D5A)
-![Go](https://img.shields.io/badge/Go-121212?style=flat-square&logo=go&logoColor=FF4D5A)
-![Python](https://img.shields.io/badge/Python-121212?style=flat-square&logo=python&logoColor=FF4D5A)
-![JavaScript](https://img.shields.io/badge/JavaScript-121212?style=flat-square&logo=javascript&logoColor=FF4D5A)
-![PHP](https://img.shields.io/badge/PHP-121212?style=flat-square&logo=php&logoColor=FF4D5A)
-![Laravel](https://img.shields.io/badge/Laravel-121212?style=flat-square&logo=laravel&logoColor=FF4D5A)
-![React](https://img.shields.io/badge/React-121212?style=flat-square&logo=react&logoColor=FF4D5A)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-121212?style=flat-square&logo=postgresql&logoColor=FF4D5A)
-![Linux](https://img.shields.io/badge/Linux-121212?style=flat-square&logo=linux&logoColor=FF4D5A)
-![Git](https://img.shields.io/badge/Git-121212?style=flat-square&logo=git&logoColor=FF4D5A)
+![C](https://img.shields.io/badge/C-121212?style=for-the-badge&logo=c&logoColor=FF4D5A)
+![C++](https://img.shields.io/badge/C++-121212?style=for-the-badge&logo=cplusplus&logoColor=FF4D5A)
+![Rust](https://img.shields.io/badge/Rust-121212?style=for-the-badge&logo=rust&logoColor=FF4D5A)
+![Go](https://img.shields.io/badge/Go-121212?style=for-the-badge&logo=go&logoColor=FF4D5A)
+![Python](https://img.shields.io/badge/Python-121212?style=for-the-badge&logo=python&logoColor=FF4D5A)
+![JavaScript](https://img.shields.io/badge/JavaScript-121212?style=for-the-badge&logo=javascript&logoColor=FF4D5A)
+![PHP](https://img.shields.io/badge/PHP-121212?style=for-the-badge&logo=php&logoColor=FF4D5A)
+![Laravel](https://img.shields.io/badge/Laravel-121212?style=for-the-badge&logo=laravel&logoColor=FF4D5A)
+![React](https://img.shields.io/badge/React-121212?style=for-the-badge&logo=react&logoColor=FF4D5A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-121212?style=for-the-badge&logo=postgresql&logoColor=FF4D5A)
+![Linux](https://img.shields.io/badge/Linux-121212?style=for-the-badge&logo=linux&logoColor=FF4D5A)
+![Git](https://img.shields.io/badge/Git-121212?style=for-the-badge&logo=git&logoColor=FF4D5A)
 
-### `$ ls ~/projects --featured`
+## 🖥️ Operating Systems
 
-| Project | Description |
-| --- | --- |
-| [`algo-app/`](https://github.com/Khaled10A/algo-app) ([live](https://algo-app-lilac.vercel.app)) | Algorithm visualizer and benchmark, built with a teammate |
-| [`evosec-portscanner/`](https://github.com/Khaled10A/evosec-portscanner) | Python port scanner with CLI and GUI |
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-121212?style=for-the-badge&logo=archlinux&logoColor=FF4D5A)
+![openSUSE](https://img.shields.io/badge/openSUSE-121212?style=for-the-badge&logo=opensuse&logoColor=FF4D5A)
+![Fedora](https://img.shields.io/badge/Fedora-121212?style=for-the-badge&logo=fedora&logoColor=FF4D5A)
+![Windows Server](https://img.shields.io/badge/Windows_Server-121212?style=for-the-badge)
 
-### `$ ls ~/projects/42`
+## 🚀 Featured Projects
 
-| Project | Description |
-| --- | --- |
-| [`libft/`](https://github.com/Khaled10A/Libft) | My own C library |
-| [`get_next_line/`](https://github.com/Khaled10A/get_next_line) | Read a file descriptor line by line |
-| [`ft_printf/`](https://github.com/Khaled10A/ft_printf) | `printf` re-implemented in C |
-| [`push_swap/`](https://github.com/Khaled10A/PUSH_SWAP) | Group project: stack sorting |
-| [`grademe-portfolio/`](https://github.com/Khaled10A/grademe-portfolio) | Exercises validated by Grademe |
-| [`python/`](https://github.com/Khaled10A/Python) | 42 Python modules |
+### [Algo App](https://github.com/Khaled10A/algo-app) · [Live Demo](https://algo-app-lilac.vercel.app)
+Interactive algorithm visualizer and benchmark covering sorting, string matching, graph algorithms and more. Built with a teammate using React, Vite, hand-written SVG, Vitest, Cypress and an AI assistant powered by Groq.
 
-### `$ ./streak.sh`
+### [Port Scanner](https://github.com/Khaled10A/evosec-portscanner)
+Python port scanner with both CLI and desktop GUI that checks the most common ports, wrapped in a DedSec-inspired look.
+
+## 🧪 42 Journey
+
+| Project | What it is | Language |
+| --- | --- | --- |
+| [Libft](https://github.com/Khaled10A/Libft) | My own C library: libc functions, extra utilities and linked lists | C |
+| [get_next_line](https://github.com/Khaled10A/get_next_line) | Reads a file descriptor one line at a time | C |
+| [ft_printf](https://github.com/Khaled10A/ft_printf) | A re-implementation of C `printf` as a static library | C |
+| [push_swap](https://github.com/Khaled10A/PUSH_SWAP) | Group project: sorts a stack of integers with a limited instruction set | C |
+| [grademe-portfolio](https://github.com/Khaled10A/grademe-portfolio) | Exercises validated by Grademe | — |
+| [Python](https://github.com/Khaled10A/Python) | 42 Python modules, starting with Growing Code | Python |
 
 ![streak](https://streak-stats.demolab.com?user=Khaled10A&theme=dark&background=121212&ring=C8102E&fire=FF4D5A&currStreakLabel=FF4D5A)
 
-### `$ cat contact.txt`
+## 📫 Find Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Khaled10A-121212?style=flat-square&logo=github&logoColor=FF4D5A)](https://github.com/Khaled10A)
-[![Instagram](https://img.shields.io/badge/Instagram-__10qrv-121212?style=flat-square&logo=instagram&logoColor=FF4D5A)](https://www.instagram.com/_10qrv/)
+[![GitHub](https://img.shields.io/badge/GitHub-Khaled10A-121212?style=for-the-badge&logo=github&logoColor=FF4D5A)](https://github.com/Khaled10A)
+[![Instagram](https://img.shields.io/badge/Instagram-__10qrv-121212?style=for-the-badge&logo=instagram&logoColor=FF4D5A)](https://www.instagram.com/_10qrv/)
 
-```console
-khaled@github:~$ exit
-logout
-```
+---
+
+`> learn. break. build.`
