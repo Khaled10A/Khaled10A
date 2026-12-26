@@ -1,6 +1,6 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:121212,100:C8102E&height=180&section=header&text=Khaled%20Alnajjar&fontColor=ffffff&fontSize=48)
 
-![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4D5A&width=500&lines=Cybersecurity+Student;42+Amman+Learner;Future+Red+Teamer;Learn.+Break.+Build.)
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4D5A&width=500&lines=Cybersecurity+%26+Systems+Engineering;Future+Red+Teamer;Learn.+Break.+Build.)
 
 > `$ whoami`
 > Computer Science student focused on Cybersecurity. I build things to understand how they break.
