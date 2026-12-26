@@ -46,7 +46,6 @@ Python port scanner with both CLI and desktop GUI that checks the most common po
 | [get_next_line](https://github.com/Khaled10A/get_next_line) | Reads a file descriptor one line at a time | C |
 | [ft_printf](https://github.com/Khaled10A/ft_printf) | A re-implementation of C `printf` as a static library | C |
 | [push_swap](https://github.com/Khaled10A/PUSH_SWAP) | Group project: sorts a stack of integers with a limited instruction set | C |
-| [exam-rank02](https://github.com/Khaled10A/exam-rank02) | Exam Rank 02 practice solutions | C |
 | [grademe-portfolio](https://github.com/Khaled10A/grademe-portfolio) | Exercises validated by Grademe | — |
 | [Python](https://github.com/Khaled10A/Python) | 42 Python modules, starting with Growing Code | Python |
 
