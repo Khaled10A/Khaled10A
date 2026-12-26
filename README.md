@@ -1,6 +1,6 @@
 ![header](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=48&pause=5000&color=FF4D5A&center=true&vCenter=true&width=800&height=100&lines=Khaled+Alnajjar)
 
-![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4D5A&width=500&lines=Cybersecurity+%26+Systems+Engineering;Future+Red+Teamer;Learn.+Break.+Build.)
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4D5A&width=500&lines=Cybersecurity+%26+Systems+Engineering;Future+Red+Teamer;Learn.+Break.+Build.;Simply+lovely.)
 
 > `$ whoami`
 > Computer Science student focused on Cybersecurity. I build things to understand how they break.
