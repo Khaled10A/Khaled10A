@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:121212,100:C8102E&height=180&section=header&text=Khaled%20Alnajjar&fontColor=ffffff&fontSize=48)
+![header](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=48&pause=5000&color=FF4D5A&center=true&vCenter=true&width=800&height=100&lines=Khaled+Alnajjar)
 
 ![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4D5A&width=500&lines=Cybersecurity+%26+Systems+Engineering;Future+Red+Teamer;Learn.+Break.+Build.)
 
