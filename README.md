@@ -1,63 +1,57 @@
-![header](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=48&pause=5000&color=FF4D5A&center=true&vCenter=true&width=800&height=100&lines=Khaled+Alnajjar)
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Khaled Alnajjar</h1>
 
-![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4D5A&width=700&lines=Cybersecurity+%26+Systems+Engineering;I+win.+That%27s+what+I+do.;I%27m+not+here+to+finish+fourth.;Simply+lovely.)
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-> `$ whoami`
-> Computer Science student focused on Cybersecurity. I build things to understand how they break.
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-- 🎓 Computer Science (Cybersecurity), Amman Arab University
-- 🧠 Member of 42 Amman
-- 🎯 Working toward: Red Team, Bug Bounty and Hardware Offensive Security
-- 🔭 Also interested in: Software Engineering, AI and FinTech
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=khaled10a"><img src="https://www.gitskins.com/api/section/stats?username=khaled10a&theme=github-dark&mode=dark" alt="khaled10a's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=khaled10a&theme=nightowl&hide_border=true&cache_seconds=86400" alt="khaled10a's GitHub Streak" width="49%" />
+</p>
 
-## ⚙️ Tech Stack
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=khaled10a&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=khaled10a&theme=github-dark&mode=dark" alt="Khaled Alnajjar's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=khaled10a&theme=github-dark&mode=dark" alt="khaled10a's Activity Graph" />
+</p>
 
-![C](https://img.shields.io/badge/C-121212?style=for-the-badge&logo=c&logoColor=FF4D5A)
-![C++](https://img.shields.io/badge/C++-121212?style=for-the-badge&logo=cplusplus&logoColor=FF4D5A)
-![Rust](https://img.shields.io/badge/Rust-121212?style=for-the-badge&logo=rust&logoColor=FF4D5A)
-![Go](https://img.shields.io/badge/Go-121212?style=for-the-badge&logo=go&logoColor=FF4D5A)
-![Python](https://img.shields.io/badge/Python-121212?style=for-the-badge&logo=python&logoColor=FF4D5A)
-![JavaScript](https://img.shields.io/badge/JavaScript-121212?style=for-the-badge&logo=javascript&logoColor=FF4D5A)
-![PHP](https://img.shields.io/badge/PHP-121212?style=for-the-badge&logo=php&logoColor=FF4D5A)
-![Laravel](https://img.shields.io/badge/Laravel-121212?style=for-the-badge&logo=laravel&logoColor=FF4D5A)
-![React](https://img.shields.io/badge/React-121212?style=for-the-badge&logo=react&logoColor=FF4D5A)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-121212?style=for-the-badge&logo=postgresql&logoColor=FF4D5A)
-![Linux](https://img.shields.io/badge/Linux-121212?style=for-the-badge&logo=linux&logoColor=FF4D5A)
-![Git](https://img.shields.io/badge/Git-121212?style=for-the-badge&logo=git&logoColor=FF4D5A)
+## 🛠️ Languages & Tools
 
-## 🖥️ Operating Systems
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-121212?style=for-the-badge&logo=archlinux&logoColor=FF4D5A)
-![openSUSE](https://img.shields.io/badge/openSUSE-121212?style=for-the-badge&logo=opensuse&logoColor=FF4D5A)
-![Fedora](https://img.shields.io/badge/Fedora-121212?style=for-the-badge&logo=fedora&logoColor=FF4D5A)
-![Windows Server](https://img.shields.io/badge/Windows_Server-121212?style=for-the-badge)
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-## 🚀 Featured Projects
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-### [Algo App](https://github.com/Khaled10A/algo-app) · [Live Demo](https://algo-app-lilac.vercel.app)
-Interactive algorithm visualizer and benchmark covering sorting, string matching, graph algorithms and more. Built with a teammate using React, Vite, hand-written SVG, Vitest, Cypress and an AI assistant powered by Groq.
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-### [Port Scanner](https://github.com/Khaled10A/evosec-portscanner)
-Python port scanner with both CLI and desktop GUI that checks the most common ports, wrapped in a DedSec-inspired look.
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-## 🧪 42 Journey
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-| Project | What it is | Language |
-| --- | --- | --- |
-| [Libft](https://github.com/Khaled10A/Libft) | My own C library: libc functions, extra utilities and linked lists | C |
-| [get_next_line](https://github.com/Khaled10A/get_next_line) | Reads a file descriptor one line at a time | C |
-| [ft_printf](https://github.com/Khaled10A/ft_printf) | A re-implementation of C `printf` as a static library | C |
-| [push_swap](https://github.com/Khaled10A/PUSH_SWAP) | Group project: sorts a stack of integers with a limited instruction set | C |
-| [grademe-portfolio](https://github.com/Khaled10A/grademe-portfolio) | Exercises validated by Grademe | — |
-| [Python](https://github.com/Khaled10A/Python) | 42 Python modules, starting with Growing Code | Python |
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-![streak](https://streak-stats.demolab.com?user=Khaled10A&theme=dark&background=121212&ring=C8102E&fire=FF4D5A&currStreakLabel=FF4D5A)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=khaled10a&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=khaled10a&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=khaled10a&theme=github-dark&mode=dark" />
+</picture>
 
-## 📫 Find Me
+<div align="center">
+  <!---->
+</div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Khaled10A-121212?style=for-the-badge&logo=github&logoColor=FF4D5A)](https://github.com/Khaled10A)
-[![Instagram](https://img.shields.io/badge/Instagram-__10qrv-121212?style=for-the-badge&logo=instagram&logoColor=FF4D5A)](https://www.instagram.com/_10qrv/)
-
----
-
-`> learn. break. build.`
+<p align="center"><sub>Khaled Alnajjar · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=khaled10a">GitSkins</a></sub></p>
