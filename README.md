@@ -1,5 +1,7 @@
 ![header](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=48&pause=5000&color=FF4D5A&center=true&vCenter=true&width=800&height=100&lines=Khaled+Alnajjar)
 
+<img src="./evosec.gif" width="100%" alt="EVOSEC">
+
 ![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4D5A&width=700&lines=Cybersecurity+%26+Systems+Engineering;I+win.+That%27s+what+I+do.;I%27m+not+here+to+finish+fourth.;Simply+lovely.)
 
 > `$ whoami`
